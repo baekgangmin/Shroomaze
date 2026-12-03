@@ -4,7 +4,11 @@
 
 <p align="center">
   <a href="https://baekgangmin.itch.io/shroomaze"><b>🎮 itch.io에서 다운로드</b></a> ·
-  <b>🎬 트레일러</b> <i>(링크 추가 예정)</i>
+  <a href="https://youtu.be/2wXxstdCGoU"><b>🎬 플레이 영상</b></a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/2wXxstdCGoU"><img src="https://img.youtube.com/vi/2wXxstdCGoU/hqdefault.jpg" width="560" alt="Shroomaze 플레이 영상 (클릭하면 유튜브에서 재생)"></a>
 </p>
 
 로우폴리 3D 숲속 미로에서 색깔별 버섯을 모으는 서바이벌 수집 게임입니다. 영화 <메이즈 러너>에서 영감을 받았습니다.
@@ -37,7 +41,7 @@
 
 ## 플레이 영상
 
-트레일러(45초)는 위 링크, 전체 플레이는 `Submission/Movie_007.mp4` 참고 (녹화 시간을 줄이기 위해 제한시간·목표치를 임시로 낮추고 버섯을 입구 근처에 배치해서 촬영했습니다. 실제 플레이 설정은 제한시간 90초 / 색깔당 목표 15개입니다).
+[유튜브 플레이 영상](https://youtu.be/2wXxstdCGoU) 참고 (녹화 시간을 줄이기 위해 제한시간·목표치를 임시로 낮추고 버섯을 입구 근처에 배치해서 촬영했습니다. 실제 플레이 설정은 제한시간 90초 / 색깔당 목표 15개입니다).
 
 ## 조작법
 
