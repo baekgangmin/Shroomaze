@@ -1,6 +1,16 @@
-# 🍄 Shroomaze
+# 🍄 Shroomaze — 버섯 미로
+
+![Shroomaze](Docs/images/title.jpg)
+
+<p align="center">
+  <a href="https://baekgangmin.itch.io/shroomaze"><b>🎮 itch.io에서 다운로드</b></a> ·
+  <b>🎬 트레일러</b> <i>(링크 추가 예정)</i>
+</p>
 
 로우폴리 3D 숲속 미로에서 색깔별 버섯을 모으는 서바이벌 수집 게임입니다. 영화 <메이즈 러너>에서 영감을 받았습니다.
+
+- **개발**: 1인 개발 · Unity 6 (URP) · C#
+- **플랫폼**: Windows 64비트
 
 ![Hub overview](Screenshots/hub_overview.png)
 
@@ -27,7 +37,7 @@
 
 ## 플레이 영상
 
-`Submission/Movie_007.mp4` 참고 (녹화 시간을 줄이기 위해 제한시간·목표치를 임시로 낮추고 버섯을 입구 근처에 배치해서 촬영했습니다. 실제 플레이 설정은 제한시간 90초 / 색깔당 목표 15개입니다).
+트레일러(45초)는 위 링크, 전체 플레이는 `Submission/Movie_007.mp4` 참고 (녹화 시간을 줄이기 위해 제한시간·목표치를 임시로 낮추고 버섯을 입구 근처에 배치해서 촬영했습니다. 실제 플레이 설정은 제한시간 90초 / 색깔당 목표 15개입니다).
 
 ## 조작법
 
